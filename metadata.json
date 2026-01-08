@@ -1,0 +1,7 @@
+{
+  "name": "AI 悦色 - 色彩穿搭专家",
+  "description": "基于 Gemini AI 的个人色彩测试与穿搭推荐平台。上传照片即可获取肤色分析、脸型识别及全方位的色彩穿搭与发型建议，并支持 AI 实时换装预览。",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
